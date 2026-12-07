@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: autism-disability-or-difference
+question: "Is autism a disability or a different way of experiencing the world?"
 ---
 
 It can be both, and autistic people do not all describe their experience in the same way. Autism is a different neurodevelopmental profile and, for many people, it is also a disability because it can involve substantial support needs or barriers in environments designed for non-autistic people.
