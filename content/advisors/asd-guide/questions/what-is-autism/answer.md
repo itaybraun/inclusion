@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: what-is-autism
+question: "What is Autism Spectrum Disorder (ASD)?"
 ---
 
 Autism Spectrum Disorder (ASD), often called autism, is a neurodevelopmental condition. It describes a pattern of differences in social communication and interaction, together with restricted or repetitive behaviors, interests, or activities. Sensory experiences may also be different.

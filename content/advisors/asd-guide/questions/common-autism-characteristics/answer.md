@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: common-autism-characteristics
+question: "What are the common characteristics of autism?"
 ---
 
 Autism is commonly associated with differences in two broad areas:

@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: causes-of-autism
+question: "What causes autism?"
 ---
 
 There is no single known cause of autism. Research indicates that genetics play an important role, and many different genes may be involved. Other developmental factors may also contribute, but the science is complex and does not explain every person's autism.

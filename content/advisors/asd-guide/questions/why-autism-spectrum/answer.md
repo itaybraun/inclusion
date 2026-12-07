@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: why-autism-spectrum
+question: "Why is autism called a spectrum?"
 ---
 
 “Spectrum” describes the wide range and combination of ways autism can show up. It is not a single line from “a little autistic” to “very autistic,” and it does not mean that every autistic person has the same traits.

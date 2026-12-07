@@ -142,7 +142,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autistic-people-intelligence/answer.md", "he": "questions/autistic-people-intelligence/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -159,7 +159,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autistic-emotions/answer.md", "he": "questions/autistic-emotions/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -176,7 +176,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autistic-children-friendship/answer.md", "he": "questions/autistic-children-friendship/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -193,7 +193,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/recognize-autism-by-appearance/answer.md", "he": "questions/recognize-autism-by-appearance/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -210,7 +210,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autistic-world-perception/answer.md", "he": "questions/autistic-world-perception/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -227,7 +227,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/sensory-processing/answer.md", "he": "questions/sensory-processing/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -244,7 +244,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/everyday-situations-overwhelming/answer.md", "he": "questions/everyday-situations-overwhelming/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -261,7 +261,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autism-communication/answer.md", "he": "questions/autism-communication/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -278,7 +278,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/social-cues/answer.md", "he": "questions/social-cues/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -295,7 +295,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autistic-children-want-friends/answer.md", "he": "questions/autistic-children-want-friends/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -312,7 +312,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/special-interests/answer.md", "he": "questions/special-interests/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -329,7 +329,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/changes-and-transitions/answer.md", "he": "questions/changes-and-transitions/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -346,7 +346,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/functioning-labels/answer.md", "he": "questions/functioning-labels/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -363,7 +363,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/abilities-vs-support-needs/answer.md", "he": "questions/abilities-vs-support-needs/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -380,7 +380,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autism-support-levels/answer.md", "he": "questions/autism-support-levels/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -397,7 +397,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/academically-successful-support-needs/answer.md", "he": "questions/academically-successful-support-needs/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -414,7 +414,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/strengths-and-daily-task-challenges/answer.md", "he": "questions/strengths-and-daily-task-challenges/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -431,7 +431,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/support-needs-vary-by-situation/answer.md", "he": "questions/support-needs-vary-by-situation/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -448,7 +448,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/meltdowns-and-shutdowns/answer.md", "he": "questions/meltdowns-and-shutdowns/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -465,7 +465,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/emotional-dysregulation/answer.md", "he": "questions/emotional-dysregulation/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -482,7 +482,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/stimming/answer.md", "he": "questions/stimming/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -499,7 +499,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/masking/answer.md", "he": "questions/masking/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -516,7 +516,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/school-and-home-behavior/answer.md", "he": "questions/school-and-home-behavior/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -533,7 +533,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/neurodiversity/answer.md", "he": "questions/neurodiversity/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -550,7 +550,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/ableism/answer.md", "he": "questions/ableism/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -567,7 +567,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autistic-child-or-child-with-autism/answer.md", "he": "questions/autistic-child-or-child-with-autism/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -584,7 +584,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/autism-affirming-approach/answer.md", "he": "questions/autism-affirming-approach/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -601,7 +601,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/aba/answer.md", "he": "questions/aba/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -622,7 +622,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/change-behavior-or-support-development/answer.md", "he": "questions/change-behavior-or-support-development/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   },
@@ -639,7 +639,7 @@
     },
     "keywords": { "en": [], "he": [] },
     "translationStatus": { "en": "draft", "he": "needs-human-review" },
-    "answerFiles": { "en": "" },
+    "answerFiles": { "en": "questions/nothing-about-us-without-us/answer.md", "he": "questions/nothing-about-us-without-us/answer-he.md" },
     "relatedAdvisors": [],
     "media": null
   }

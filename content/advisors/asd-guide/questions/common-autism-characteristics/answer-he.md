@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: common-autism-characteristics
+question: "מהם המאפיינים הנפוצים של אוטיזם?"
 ---
 
 אוטיזם קשור בדרך כלל להבדלים בשני תחומים רחבים:

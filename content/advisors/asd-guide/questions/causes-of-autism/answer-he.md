@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: causes-of-autism
+question: "מה גורם לאוטיזם?"
 ---
 
 אין גורם יחיד ומוכר לאוטיזם. מחקרים מצביעים על כך שלגנטיקה יש תפקיד חשוב, וייתכן שמעורבים גנים רבים ושונים. גם גורמים אחרים הקשורים להתפתחות עשויים לתרום, אך המחקר מורכב ואינו מסביר את האוטיזם של כל אדם.

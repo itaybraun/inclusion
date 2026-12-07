@@ -4,6 +4,7 @@ writtenBy: AI-assisted draft
 writtenAt: 2026-11-25
 reviewStatus: awaiting-expert-review
 questionId: why-autism-spectrum
+question: "למה אוטיזם נקרא ספקטרום?"
 ---
 
 המילה "ספקטרום" מתארת את המגוון הרחב ואת השילובים השונים שבהם אוטיזם עשוי להתבטא. אין מדובר בסולם יחיד מ"קצת אוטיסט" ל"מאוד אוטיסט", והיא אינה אומרת שלכל האנשים האוטיסטים יש אותם מאפיינים.
