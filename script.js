@@ -696,8 +696,8 @@ function updateAdvisorDetails(card) {
 async function loadAdvisorContent(advisorId) {
   const base = `content/advisors/${advisorId}/`;
   const [categoriesResponse, questionsResponse] = await Promise.all([
-    fetch(`${base}categories.json?v=ari-demo-v1`),
-    fetch(`${base}questions.json?v=ari-demo-v1`)
+    fetch(`${base}categories.json?v=asd-guide-bilingual-answers-v1`),
+    fetch(`${base}questions.json?v=asd-guide-bilingual-answers-v1`)
   ]);
 
   if (!categoriesResponse.ok || !questionsResponse.ok) {
@@ -824,7 +824,7 @@ async function selectAdvisorQuestion(question) {
 
   answerPanel.textContent = uiText[currentLanguage].loadingAnswer;
   try {
-    const response = await fetch(`content/advisors/${currentAdvisorId}/${answerFile}?v=ari-demo-v1`);
+    const response = await fetch(`content/advisors/${currentAdvisorId}/${answerFile}?v=asd-guide-bilingual-answers-v1`);
     if (!response.ok) throw new Error("Answer unavailable");
     const markdown = await response.text();
     if (requestId === answerRequestId) answerPanel.innerHTML = renderMarkdown(markdown);
