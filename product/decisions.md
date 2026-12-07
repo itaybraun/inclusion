@@ -16,9 +16,9 @@ Inclusion will focus its initial product and content on supporting autistic stud
 
 The Teacher Guide is the only advisor with a reviewed question-and-answer library. Classroom Aide and ASD Guide remain not ready by default until their expert content is prepared, except for the time-limited ASD Guide development demo below.
 
-### Temporary ASD Guide development demo
+### ASD Guide availability update — 2026-12-08
 
-For 48 hours, through 2026-11-27 01:10 (UTC+02:00), Ari is temporarily available in the development demo. All 35 English and Hebrew questions are shown; only the first five questions have answer drafts in English and Hebrew. The advisor page must visibly warn that the content is unreviewed and may be inaccurate, and questions without answers must say so. When the demo expires, Ari returns to "The advisor is not ready yet." This temporary preview does not change the draft or expert-review status of the content.
+The temporary time limit for Ari has been removed. The ASD Guide remains accessible without an automatic expiry. This changes availability only: the advisor, questions, and answers retain their existing draft and expert-review statuses. All available questions may be browsed, and questions without answer drafts must say so. Access does not imply that content has been expert-reviewed or published.
 
 ### Removed from the current product scope
 

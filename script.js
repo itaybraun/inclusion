@@ -16,8 +16,6 @@ const categoryNav = document.querySelector("#category-nav");
 const questionTitle = document.querySelector("#question-title");
 const questionCategory = document.querySelector("#question-category");
 const answerPanel = document.querySelector("#answer-panel");
-const ariCard = document.querySelector('.advisor-card[data-content-id="asd-guide"]');
-const ariDemoExpiresAt = Date.parse("2026-11-26T23:10:06Z");
 let currentLanguage = "en";
 let advisorCategories = [];
 let advisorQuestions = [];
@@ -50,7 +48,7 @@ const uiText = {
     detailDescription: "Practical, classroom-focused guidance for teachers supporting an autistic student.",
     searchLabel: "Search Maya's guidance",
     ariSearchLabel: "Search Ari's guidance",
-    ariAnswerPending: "An answer for this question has not been prepared yet. This demo includes answer drafts for the first five questions only.",
+    ariAnswerPending: "An answer draft has not been prepared for this question yet. Answer drafts are available for only the first five questions.",
     loadingQuestions: "Loading questions…",
     contentUnavailable: "The advisor content could not be loaded.",
     noQuestionSelected: "Select a question from the menu to read its answer.",
@@ -117,7 +115,7 @@ const uiText = {
     detailDescription: "הכוונה מעשית למורים התומכים בתלמידים אוטיסטים.",
     searchLabel: "חיפוש בהכוונה של מאיה",
     ariSearchLabel: "חיפוש בהכוונה של ארי",
-    ariAnswerPending: "תשובה לשאלה זו עדיין לא הוכנה. בהדגמה זו קיימות טיוטות תשובה לחמש השאלות הראשונות בלבד.",
+    ariAnswerPending: "טיוטת תשובה לשאלה זו עדיין לא הוכנה. קיימות טיוטות תשובה לחמש השאלות הראשונות בלבד.",
     loadingQuestions: "השאלות נטענות…",
     contentUnavailable: "לא ניתן לטעון את תוכן המדריך.",
     noQuestionSelected: "בחרו שאלה מהתפריט כדי לקרוא את התשובה.",
@@ -884,41 +882,6 @@ function escapeInlineMarkdown(value) {
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
   return escaped;
 }
-
-function ariDemoIsAvailable() {
-  return Date.now() < ariDemoExpiresAt;
-}
-
-function updateAriDemoAvailability() {
-  const isAvailable = ariDemoIsAvailable();
-  ariCard.dataset.status = isAvailable ? "ready" : "not-ready";
-  ariCard.classList.toggle("ready", isAvailable);
-  ariCard.classList.toggle("not-ready", !isAvailable);
-  ariCard.querySelector(".advisor-status").hidden = isAvailable;
-
-  const text = uiText[currentLanguage];
-  ariCard.setAttribute(
-    "aria-label",
-    isAvailable
-      ? currentLanguage === "he" ? `פתיחת ${text.ari}, ${text.asdGuide}` : `Open ${text.ari}, ${text.asdGuide}`
-      : `${text.ari}, ${text.asdGuide}, ${text.notReady}`
-  );
-
-  if (!isAvailable && currentAdvisorId === "asd-guide" && !teacherDetail.hidden) {
-    window.location.reload();
-  }
-}
-
-updateAriDemoAvailability();
-if (ariDemoIsAvailable()) {
-  window.setTimeout(
-    updateAriDemoAvailability,
-    Math.max(0, ariDemoExpiresAt - Date.now()) + 50
-  );
-}
-document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) updateAriDemoAvailability();
-});
 
 document.querySelector("#detail-back").addEventListener("click", () => {
   teacherDetail.hidden = true;
